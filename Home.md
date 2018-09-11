@@ -31,18 +31,19 @@ Really easy, right? <br />
 
 <h2>How to add extra source set for our project</h2>
 This is also really easy. You can open build.gradle file and edit this block: <br/>
-<div>
-sourceSets {<br />
-&nbsp;&nbsp;main { <br />
-&nbsp;&nbsp;&nbsp;&nbsp;java { <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;srcDirs = ['src/main/java', 'path/to/your/new dir'] <br />
-&nbsp;&nbsp;&nbsp;&nbsp;} <br />
-&nbsp;&nbsp;&nbsp;&nbsp;resources { <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;srcDirs = ['path/to/your/resources dir'] <br />
-&nbsp;&nbsp;&nbsp;&nbsp;} <br />
-&nbsp;&nbsp;} <br />
-} <br />
-</div>
-<br />
+
+```java
+sourceSets {  
+  main {  
+    java {  
+      srcDirs = ['src/main/java', 'path/to/your/new dir']  
+    }   
+    resources {   
+      srcDirs = ['path/to/your/resources dir']   
+    }   
+  }   
+}   
+```
+   
 <h2> How to write script in Gradle? </h2>
 If you interested in Gralde script, you can just check the manual book on <a href="https://docs.gradle.org/current/userguide/userguide.html">Gradle official site.</a>
