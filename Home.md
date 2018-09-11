@@ -27,7 +27,6 @@ Or directly write
 <code>testCompile 'junit:junit:4.12'</code>
 </div>
 <br />
-Really easy, right? <br />
 
 <h2>How to add extra source set for our project</h2>
 This is also really easy. You can open build.gradle file and edit this block: <br/>
